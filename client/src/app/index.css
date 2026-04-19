@@ -1,0 +1,109 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap');
+
+@theme {
+  --color-background: #0a0e14;
+  --color-surface-lowest: #000000;
+  --color-surface-low: #0f141a;
+  --color-surface: #151a21;
+  --color-surface-high: #1b2028;
+  --color-surface-highest: #20262f;
+  
+  --color-primary: #00F0FF;
+  --color-primary-dim: #00deec;
+  --color-primary-container: #00eefc;
+  --color-on-primary: #003f43;
+  
+  --color-secondary: #d575ff;
+  --color-secondary-dim: #b90afc;
+  
+  --color-tertiary: #50FFB1;
+  
+  --color-on-surface: #f1f3fc;
+  --color-on-surface-variant: #a8abb3;
+  
+  --font-display: 'Space Grotesk', sans-serif;
+  --font-body: 'Inter', sans-serif;
+}
+
+body {
+    background-color: var(--color-background);
+    color: var(--color-on-surface);
+    font-family: var(--font-body);
+    margin: 0;
+    min-height: 100vh;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-display);
+}
+
+.glass-panel {
+    background: rgba(32, 38, 47, 0.4);
+    backdrop-filter: blur(24px);
+    -webkit-backdrop-filter: blur(24px);
+    border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.glow-primary {
+    box-shadow: 0 0 40px rgba(0, 240, 255, 0.08);
+}
+
+.text-gradient {
+    background: linear-gradient(to right, var(--color-primary), var(--color-tertiary));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.glow-secondary {
+    box-shadow: 0 0 40px rgba(213, 117, 255, 0.08);
+}
+
+.glow-success {
+    box-shadow: 0 0 40px rgba(80, 255, 177, 0.15);
+}
+
+.score-gradient-1 {
+    background: linear-gradient(135deg, rgba(0, 240, 255, 0.1), rgba(0, 240, 255, 0.0));
+    border-top: 1px solid rgba(0, 240, 255, 0.2);
+}
+
+.score-gradient-2 {
+    background: linear-gradient(135deg, rgba(80, 255, 177, 0.1), rgba(80, 255, 177, 0.0));
+    border-top: 1px solid rgba(80, 255, 177, 0.2);
+}
+
+::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+}
+::-webkit-scrollbar-track {
+    background: var(--color-surface-low); 
+}
+::-webkit-scrollbar-thumb {
+    background: var(--color-surface-highest); 
+    border-radius: 10px;
+}
+::-webkit-scrollbar-thumb:hover {
+    background: var(--color-primary-dim); 
+}
+
+/* Custom markdown styling */
+.markdown-body pre {
+    background: var(--color-surface-lowest);
+    padding: 1rem;
+    border-radius: 0.5rem;
+    overflow-x: auto;
+    margin: 1rem 0;
+    font-size: 0.875rem;
+    border: 1px solid rgba(255, 255, 255, 0.05);
+}
+.markdown-body code {
+    font-family: monospace;
+    color: var(--color-on-surface);
+}
+.markdown-body p {
+    margin-bottom: 1rem;
+    line-height: 1.6;
+    color: var(--color-on-surface-variant);
+}
